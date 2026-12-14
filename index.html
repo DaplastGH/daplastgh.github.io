@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DAPLAST - Portal del empleado</title>
+
+  <!-- Para instalarlo como app en el móvil -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#044a80">
+  <link rel="icon" type="image/png" href="img/icono-192.png">
+  <link rel="apple-touch-icon" href="img/icono-180.png">
+  <meta name="apple-mobile-web-app-title" content="DAPLAST">
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      font-family: Arial, sans-serif;
+      background-color: #f7f7f7;
+      color: #333333;
+    }
+
+    .page-container {
+      width: 100%;
+      padding: 40px 20px;
+    }
+
+    .portal-box {
+      max-width: 1100px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 35px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    }
+
+    .logo-daplast {
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    .logo-daplast img {
+      max-width: 220px;
+      height: auto;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 28px;
+      margin: 0 0 35px;
+    }
+
+    /* ===== Tarjetas de acceso ===== */
+
+    .accesos {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .acceso {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+      color: inherit;
+      background: #ffffff;
+      border: 1px solid #e5e5e5;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+    }
+
+    .acceso:hover,
+    .acceso:focus-visible {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(4, 74, 128, 0.15);
+      border-color: #c5d800;
+      outline: none;
+    }
+
+    .acceso img {
+      width: 100%;
+      aspect-ratio: 5 / 3;
+      object-fit: cover;
+      display: block;
+      background: #f0f8f4;
+    }
+
+    .acceso-texto {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 18px 20px;
+      border-top: 4px solid #c5d800;
+    }
+
+    .acceso-texto span {
+      font-size: 18px;
+      font-weight: bold;
+      color: #044a80;
+      line-height: 1.3;
+    }
+
+    .flecha {
+      flex: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #c5d800;
+      color: #044a80;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .pie {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 13px;
+      color: #777777;
+    }
+
+    /* ===== Móvil ===== */
+
+    @media (max-width: 767px) {
+      .page-container { padding: 15px; }
+      .portal-box { padding: 20px 15px; }
+      h1 { font-size: 23px; margin-bottom: 25px; }
+
+      .accesos {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .acceso img { aspect-ratio: 2 / 1; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="page-container">
+
+    <div class="portal-box">
+
+      <div class="logo-daplast">
+        <img src="img/logo-daplast.png" alt="Logo DAPLAST">
+      </div>
+
+      <h1>Portal del empleado</h1>
+
+      <nav class="accesos">
+
+        <a class="acceso" href="https://daplastgh.github.io/solicitudepi/">
+          <img src="img/epi.jpg" alt="">
+          <div class="acceso-texto">
+            <span>Solicite su equipo EPI aquí</span>
+            <div class="flecha" aria-hidden="true">›</div>
+          </div>
+        </a>
+
+        <a class="acceso" href="https://daplastgh.github.io/partes/">
+          <img src="img/fabrica.jpg" alt="">
+          <div class="acceso-texto">
+            <span>Registro de horas (Fábrica)</span>
+            <div class="flecha" aria-hidden="true">›</div>
+          </div>
+        </a>
+
+        <a class="acceso" href="https://daplastgh.github.io/partes/instalaciones/">
+          <img src="img/instalaciones.jpg" alt="">
+          <div class="acceso-texto">
+            <span>Registro de horas (Instalaciones)</span>
+            <div class="flecha" aria-hidden="true">›</div>
+          </div>
+        </a>
+
+      </nav>
+
+      <p class="pie">Consejo: añada esta página a la pantalla de inicio de su móvil para tenerla siempre a mano.</p>
+
+    </div>
+
+  </main>
+
+</body>
+</html>
