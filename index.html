@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>DAPLAST - Portal del empleado</title>
+  <title>DAPLAST - Accesos</title>
 
   <!-- Para instalarlo como app en el móvil -->
   <link rel="manifest" href="manifest.json">
@@ -40,18 +40,12 @@
 
     .logo-daplast {
       text-align: center;
-      margin-bottom: 15px;
+      margin-bottom: 30px;
     }
 
     .logo-daplast img {
       max-width: 220px;
       height: auto;
-    }
-
-    h1 {
-      text-align: center;
-      font-size: 28px;
-      margin: 0 0 35px;
     }
 
     /* ===== Tarjetas de acceso ===== */
@@ -121,19 +115,12 @@
       font-weight: bold;
     }
 
-    .pie {
-      text-align: center;
-      margin-top: 30px;
-      font-size: 13px;
-      color: #777777;
-    }
-
     /* ===== Móvil ===== */
 
     @media (max-width: 767px) {
       .page-container { padding: 15px; }
       .portal-box { padding: 20px 15px; }
-      h1 { font-size: 23px; margin-bottom: 25px; }
+      .logo-daplast { margin-bottom: 20px; }
 
       .accesos {
         grid-template-columns: 1fr;
@@ -154,8 +141,6 @@
       <div class="logo-daplast">
         <img src="img/logo-daplast.png" alt="Logo DAPLAST">
       </div>
-
-      <h1>Portal del empleado</h1>
 
       <nav class="accesos">
 
@@ -184,8 +169,6 @@
         </a>
 
       </nav>
-
-      <p class="pie">Consejo: añada esta página a la pantalla de inicio de su móvil para tenerla siempre a mano.</p>
 
     </div>
 
